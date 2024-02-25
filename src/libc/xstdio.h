@@ -1,7 +1,6 @@
 #ifndef _XSTDIO_H
 #define _XSTDIO_H
 
-#include "stdlib.h"
 #include "stdarg.h"
 
 #ifdef __sgi

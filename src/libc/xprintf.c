@@ -1,7 +1,8 @@
 #include "PRinternal/macros.h"
-#include "string.h"
-#include "stdarg.h"
+#include "stdlib.h"
+#include "getopt.h"
 #include "xstdio.h"
+#include "string.h"
 
 // TODO: these come from headers
 #ident "$Revision: 1.34 $"
